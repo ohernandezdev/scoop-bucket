@@ -1,12 +1,12 @@
 {
-    "version": "0.5.2",
+    "version": "0.5.3",
     "description": "Read, edit and make PDFs: text, tables, Markdown, forms, HTML to PDF",
     "homepage": "https://pdfblood.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ohernandezdev/pdfblood/releases/download/v0.5.2/pdfblood-windows-x64.zip",
-            "hash": "9fcc6bed6a55d117161d7f705a2061b7398828c4aebcdb928d7d2fc1699e60ca",
+            "url": "https://github.com/ohernandezdev/pdfblood/releases/download/v0.5.3/pdfblood-windows-x64.zip",
+            "hash": "04b30c8d0f823c0ebf2eaf3dd66e74a173f659c8454b386ff66fdff3677e28f6",
             "extract_dir": "pdfblood-windows-x64"
         }
     },
